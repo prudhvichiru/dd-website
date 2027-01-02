@@ -22,6 +22,7 @@ export interface Service {
   slug: string;
   name: string;
   form: FormShape;
+  icon?: string;
   short: string;
 }
 export interface Specialist {
@@ -75,7 +76,7 @@ export const locations: Location[] = [
       ['Go to Level 6', 'Our rooms are on Level 6 of the building.'],
       ['Look for Suite 603', 'This is the Dementia Diagnostics suite.'],
     ],
-    phone: '', // shown automatically once supplied
+    phone: '(07) 5689 4771',
     email: '',
     hours: '',
   },
@@ -129,30 +130,35 @@ export const services: Service[] = [
     slug: 'high-risk-alzheimers-screening',
     name: 'High-Risk Alzheimer’s Screening',
     form: 'rays',
+    icon: 'icon-assess',
     short: 'For people with a higher chance of Alzheimer’s disease, or early concerns about memory.',
   },
   {
     slug: 'comprehensive-geriatric-assessment',
     name: 'Comprehensive Geriatric Assessment',
     form: 'blocks',
+    icon: 'icon-checklist',
     short: 'A whole-person review of health, thinking, medicines, mobility and daily life.',
   },
   {
     slug: 'old-age-psychiatry',
     name: 'Old Age Psychiatry',
     form: 'dots',
+    icon: 'icon-mind-heart',
     short: 'Specialist care for mood, anxiety, behaviour and mental health in later life.',
   },
   {
     slug: 'anti-amyloid-therapy',
     name: 'Anti-Amyloid Therapy for Alzheimer’s',
     form: 'rings',
+    icon: 'icon-therapy',
     short: 'Assessment of whether this treatment may suit someone with early Alzheimer’s disease.',
   },
   {
     slug: 'capacity-assessment',
     name: 'Capacity Assessment',
     form: 'solid',
+    icon: 'icon-decision',
     short: 'A careful look at whether a person can make a particular decision at a particular time.',
   },
 ];

@@ -110,7 +110,7 @@ export function ReferAPatient() {
             ['We review the information', 'We may contact you if something important is missing or a different service would suit better.'],
             [
               'We arrange the appointment',
-              'We contact the patient or their nominated person to offer a face-to-face appointment, or telehealth where suitable.',
+              'We contact the patient or their nominated person to offer a face-to-face or telehealth appointment, where suitable.',
             ],
             ['We report back', 'You receive a letter after the assessment. It sets out our findings and the suggested plan.'],
           ]}

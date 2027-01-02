@@ -2,6 +2,7 @@ import { Hero } from '../components/Sections';
 import { Link, Button } from '../components/Links';
 import { List, Note } from '../components/Content';
 import { SideNav } from '../components/SideNav';
+import { Duo } from '../components/Shapes';
 
 const criteria: [id: string, title: string, slug: string, label: string, lead: string, items: string[]][] = [
   [
@@ -101,15 +102,15 @@ export function ReferralCriteria() {
   return (
     <>
       <Hero
-        tone="white"
+        tone="pale"
         crumb="I am a GP"
-        cls="hero-short"
         title={
           <h1>
             <strong>Referral criteria</strong>
           </h1>
         }
         lead="Use this page as a guide, not a gate. If a patient does not fit neatly into one group, tell us what worries you."
+        art={<Duo name="rings" photo="step-specialist" ext="png" alt="GP specialist consultation" pos="50% 30%" />}
       />
       <div className="wrap split index-page">
         <div className="split-head">

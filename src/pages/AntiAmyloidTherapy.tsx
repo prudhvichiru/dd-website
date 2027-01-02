@@ -1,7 +1,7 @@
 import { Hero, Split, Band, HowToEnquire } from '../components/Sections';
 import { Link, Button } from '../components/Links';
 import { List, Rows, Steps, Note } from '../components/Content';
-import { BrandForm } from '../components/Shapes';
+import { Duo } from '../components/Shapes';
 
 export function AntiAmyloidTherapy() {
   return (
@@ -16,13 +16,7 @@ export function AntiAmyloidTherapy() {
         }
         lead="A newer type of treatment for some people with early Alzheimer’s disease. It is not suitable for everyone, so careful assessment comes first."
         actions={<Button to="book-an-appointment">Ask about an assessment</Button>}
-        cls="hero-crop"
-        art={
-          <>
-            <BrandForm name="rings" />
-            <BrandForm name="rings" />
-          </>
-        }
+        art={<Duo name="rings" photo="step-next" ext="png" alt="Patient and family reviewing treatment options" pos="50% 30%" />}
       />
       <Split title="What it is">
         <p className="large">

@@ -20,7 +20,7 @@ export function HighRiskAlzheimersScreening() {
             Ask about screening
           </Button>
         }
-        art={<Duo name="rays" />}
+        art={<Duo name="rays" photo="step-notice" ext="png" alt="Person at home, noticing memory changes" pos="50% 30%" />}
       />
       <Split title="What screening involves">
         <p className="large">

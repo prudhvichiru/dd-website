@@ -27,16 +27,17 @@ interface DuoProps {
   photo?: string;
   alt?: string;
   pos?: string;
+  ext?: string;
 }
 /** The two Ds: a radial form, then a solid D or a photograph cropped to a D. */
-export function Duo({ name, photo, alt = '', pos = '50% 50%' }: DuoProps) {
+export function Duo({ name, photo, alt = '', pos = '50% 50%', ext = 'jpg' }: DuoProps) {
   return (
     <div className="duo">
       <div className="duo-form" aria-hidden="true">
         <BrandForm name={name} />
       </div>
       {photo ? (
-        <img className="duo-photo" src={`assets/img/${photo}.jpg`} alt={alt} style={{ objectPosition: pos }} />
+        <img className="duo-photo" src={`assets/img/${photo}.${ext}`} alt={alt} style={{ objectPosition: pos }} />
       ) : (
         <span className="d-solid" aria-hidden="true" />
       )}

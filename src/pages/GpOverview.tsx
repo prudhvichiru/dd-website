@@ -12,7 +12,7 @@ export function GpOverview() {
         crumb="I am a GP"
         title={<Headline first="You know your patient." second="We add the specialist view." />}
         lead="Refer for assessment by a geriatrician or old age psychiatrist, or ask a general clinical question through an eConsult."
-        art={<Duo name="blocks" />}
+        art={<Duo name="blocks" photo="step-specialist" ext="png" alt="GP specialist consultation" pos="50% 25%" />}
       />
       <Band>
         <h2 className="big">Two ways to work with us</h2>

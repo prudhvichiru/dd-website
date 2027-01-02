@@ -58,13 +58,16 @@ interface SplitProps {
   intro?: string;
   tone?: Tone;
   id?: string;
+  cls?: string;
+  art?: ReactNode;
 }
 /** Heading in the left four columns, content in the right eight: the brand grid. */
-export function Split({ title, children, intro, tone = 'white', id }: SplitProps) {
+export function Split({ title, children, intro, tone = 'white', id, cls, art }: SplitProps) {
   return (
-    <section className={cx('band', tone)} id={id}>
+    <section className={cx('band', tone, cls)} id={id}>
       <div className="wrap split">
         <div className="split-head">
+          {art && <div className="split-art" aria-hidden="true">{art}</div>}
           <h2>{title}</h2>
           {intro && <p>{intro}</p>}
         </div>

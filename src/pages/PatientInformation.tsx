@@ -1,7 +1,7 @@
 import { Headline, Hero, Split, Band, NextStep } from '../components/Sections';
 import { Link, Button, PrintButton } from '../components/Links';
 import { Rows, Steps, Faqs, Note } from '../components/Content';
-import { Svg, Duo, Framed } from '../components/Shapes';
+import { Svg, Duo, Framed, BrandForm } from '../components/Shapes';
 
 const signs = [
   ['memory', 'Memory loss and repetition'],
@@ -37,7 +37,7 @@ export function PatientInformation() {
           <Duo name="dots" photo="walking" alt="Two women walking on a beach with their arms around each other, smiling." pos="30% 60%" />
         }
       />
-      <Split title="Who we support">
+      <Split title="Who we support" cls="showcase" art={<BrandForm name="dots" />}>
         <p className="large">
           We support older people with concerns about memory, thinking, mood or behaviour, and the people who care about them.
         </p>
@@ -113,8 +113,7 @@ export function PatientInformation() {
           ]}
         />
         <Note kind="clinic">
-          Which appointments are offered by telehealth, how long appointments take, fees and rebates, and whether a referral is always
-          needed.
+          Which appointments are offered by telehealth, how long appointments take, fees and rebates, and whether a referral is always needed.
         </Note>
       </Split>
       <Split

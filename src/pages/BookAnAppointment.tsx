@@ -39,7 +39,7 @@ export function BookAnAppointment() {
                       type: 'radio',
                       cards: true,
                       required: true,
-                      error: 'Choose face-to-face, telehealth or not sure.',
+                      error: 'Choose face-to-face or not sure.',
                       options: [
                         ['Face-to-face', 'At our clinic in Tugun'],
                         ['Telehealth', 'By video or phone, where available'],

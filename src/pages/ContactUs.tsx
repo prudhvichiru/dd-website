@@ -19,50 +19,58 @@ export function ContactUs() {
       />
       {locations.map((l) => (
         <Band key={l.id} tone="white" id={l.id}>
-          <div className="split">
-            <div className="split-head">
+          <div className="media">
+            <div>
               <h2>{locations.length > 1 ? `${l.name} clinic` : 'Visit the clinic'}</h2>
-              <p>Dementia Diagnostics</p>
+              <p style={{ marginTop: '1.25rem' }}>Dementia Diagnostics</p>
+              <div style={{ marginTop: '1.5rem' }}>
+                <Address location={l} />
+                {l.phone || l.email || l.hours ? (
+                  <>
+                    <dl className="details">
+                      {l.phone ? (
+                        <>
+                          <dt>Phone</dt>
+                          <dd>
+                            <a href={`tel:${l.phone.replace(/\s/g, '')}`}>{l.phone}</a>
+                          </dd>
+                        </>
+                      ) : null}
+                      {l.email ? (
+                        <>
+                          <dt>Email</dt>
+                          <dd>
+                            <a href={`mailto:${l.email}`}>{l.email}</a>
+                          </dd>
+                        </>
+                      ) : null}
+                      {l.hours ? (
+                        <>
+                          <dt>Opening hours</dt>
+                          <dd>{l.hours}</dd>
+                        </>
+                      ) : null}
+                    </dl>
+                  </>
+                ) : null}
+                <p className="actions">
+                  <a className="btn btn-dark" href={mapLink(l)}>
+                    Open in Google Maps
+                  </a>
+                </p>
+                <Steps items={l.directions} />
+                <Note kind="clinic">
+                  {`${l.phone && l.email ? '' : 'Phone number and email address, '}opening hours, parking, public transport and accessible entry for the ${l.name} clinic.`}
+                </Note>
+              </div>
             </div>
-            <div className="split-body">
-              <Address location={l} />
-              {l.phone || l.email || l.hours ? (
-                <>
-                  <dl className="details">
-                    {l.phone ? (
-                      <>
-                        <dt>Phone</dt>
-                        <dd>
-                          <a href={`tel:${l.phone.replace(/\s/g, '')}`}>{l.phone}</a>
-                        </dd>
-                      </>
-                    ) : null}
-                    {l.email ? (
-                      <>
-                        <dt>Email</dt>
-                        <dd>
-                          <a href={`mailto:${l.email}`}>{l.email}</a>
-                        </dd>
-                      </>
-                    ) : null}
-                    {l.hours ? (
-                      <>
-                        <dt>Opening hours</dt>
-                        <dd>{l.hours}</dd>
-                      </>
-                    ) : null}
-                  </dl>
-                </>
-              ) : null}
-              <p className="actions">
-                <a className="btn btn-dark" href={mapLink(l)}>
-                  Open in Google Maps
-                </a>
-              </p>
-              <Steps items={l.directions} />
-              <Note kind="clinic">
-                {`${l.phone && l.email ? '' : 'Phone number and email address, '}opening hours, parking, public transport and accessible entry for the ${l.name} clinic.`}
-              </Note>
+            <div className="framed">
+              <img
+                src="assets/img/clinic-reception.png"
+                alt="Dementia Diagnostics clinic reception"
+                loading="lazy"
+                style={{ aspectRatio: '4/3' }}
+              />
             </div>
           </div>
         </Band>

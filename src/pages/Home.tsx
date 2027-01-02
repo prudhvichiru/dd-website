@@ -39,7 +39,7 @@ export function Home() {
               <LinkRows
                 items={[
                   ['patient-information', 'Learn what to expect', 'Signs to look for, the appointment and how to prepare'],
-                  ['book-an-appointment', 'Book an appointment', 'Send an enquiry for face-to-face or telehealth'],
+                  ['book-an-appointment', 'Book an appointment', 'Send an enquiry for a face-to-face or telehealth appointment'],
                   ['patient-information#supporting', 'Support someone you love', 'How to raise a concern and get help'],
                 ]}
               />
@@ -65,21 +65,21 @@ export function Home() {
           <ol className="focus-steps">
             <li>
               <span className="fs-art" aria-hidden="true">
-                <BrandForm name="dots" />
+                <Duo name="dots" photo="step-notice" ext="png" alt="" pos="50% 40%" />
               </span>
               <h3>Tell us what you’ve noticed</h3>
               <p>Send an enquiry, or ask your GP to refer you. You don’t need to know which service is right.</p>
             </li>
             <li>
               <span className="fs-art" aria-hidden="true">
-                <BrandForm name="rings" />
+                <Duo name="rings" photo="step-specialist" ext="png" alt="" pos="50% 40%" />
               </span>
               <h3>Meet a specialist</h3>
               <p>We listen, review your health and look at memory, thinking and mood together.</p>
             </li>
             <li>
               <span className="fs-art" aria-hidden="true">
-                <BrandForm name="solid" />
+                <Duo name="solid" photo="step-next" ext="png" alt="" pos="50% 40%" />
               </span>
               <h3>Know what comes next</h3>
               <p>We explain what we found in plain words, agree on a plan and keep your GP informed.</p>
@@ -100,7 +100,7 @@ export function Home() {
                 <li key={s.slug}>
                   <a href={`${s.slug}.html`}>
                     <span className="glyph" aria-hidden="true">
-                      <BrandForm name={s.form} />
+                      {s.icon ? <img src={`assets/img/${s.icon}.png`} alt="" loading="lazy" /> : <BrandForm name={s.form} />}
                     </span>
                     <span>
                       <strong>{s.name}</strong>
