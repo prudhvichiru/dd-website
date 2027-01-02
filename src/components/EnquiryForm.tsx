@@ -338,12 +338,6 @@ export function EnquiryForm({ id, sections: given, submit, sent, stepped = false
         hidden={!!outcome}
         onSubmit={onSubmit}
       >
-        {!settings.formEndpoint && (
-          <p className="form-status">
-            <strong>Online sending is not switched on yet.</strong> You can try this form, but the clinic will not receive your answers.
-            Please do not enter real health information.
-          </p>
-        )}
         <div className="errors" role="alert" tabIndex={-1} hidden={!message} ref={box}>
           {message?.kind === 'invalid' && (
             <>

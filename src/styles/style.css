@@ -122,10 +122,9 @@ main:focus,.form-section h3:focus,.errors:focus{outline:none}
 .link-rows a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0;border-top:1px solid var(--rule);text-decoration:none;line-height:1.35} .link-rows strong{display:block;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:.08em} .link-rows span span{color:var(--ink);font-size:1rem}
 .arrow{width:1.75rem;flex:none;transition:transform .25s var(--ease)} a:hover>.arrow{transform:translateX(.35rem)}
 .link-rows a:hover strong,.service-list a:hover strong{text-decoration-thickness:.16em}
-.service-list a{display:grid;grid-template-columns:5.5rem 1fr auto;gap:2.5rem;align-items:center;padding:1.5rem 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink);line-height:1.4} .service-list li:last-child a{border-bottom:1px solid var(--rule)}
+.service-list a{display:grid;grid-template-columns:1.5rem 1fr auto;gap:2rem;align-items:center;padding:1.5rem 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink);line-height:1.4} .service-list li:last-child a{border-bottom:1px solid var(--rule)}
 .service-list strong{display:block;color:var(--head);font-size:clamp(1.3rem,1.15rem + .6vw,1.6rem);letter-spacing:-.015em;line-height:1.2;margin-bottom:.35rem;text-decoration:underline transparent;text-underline-offset:.18em} .service-list a:hover strong{text-decoration-color:currentColor} .service-list .arrow{color:var(--head)}
-.glyph{height:5rem;color:var(--blue-light);transition:transform .5s var(--ease)} .glyph svg{height:100%;width:auto} a:hover .glyph{color:var(--blue-highlight)}
-.glyph:has(img){width:5.5rem;height:5.5rem;background:var(--blue-light);border-radius:50%;display:grid;place-items:center;padding:1rem} .glyph img{width:100%;height:100%;object-fit:contain}
+.glyph{height:3rem;aspect-ratio:1/2;flex:none;color:var(--blue-light);transition:color .25s var(--ease)} .glyph svg{width:100%;height:100%} a:hover .glyph{color:var(--blue-highlight)}
 .doctor-pill{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;align-items:center;gap:2rem;min-height:clamp(9rem,15vw,13.5rem);padding:1.75rem clamp(2rem,5vw,5rem);border-radius:99rem;text-decoration:none;line-height:1.4}
 .doctor-pill:nth-child(odd){background:var(--blue-dark);color:var(--white);--head:var(--blue-light)} .doctor-pill:nth-child(even){background:var(--blue-highlight);color:var(--blue-dark)}
 .dp-name{font-size:clamp(1.75rem,1rem + 2.5vw,3.25rem);letter-spacing:-.03em;line-height:1.05;color:var(--head)} .dp-info strong{display:block;font-size:1.2rem;color:var(--head)}
@@ -243,7 +242,7 @@ main:focus,.form-section h3:focus,.errors:focus{outline:none}
   .paths,.versus,.cols,.cols.three,.row,.next-grid,.signs-head,.fields,.cards .options,.pill{grid-template-columns:minmax(0,1fr)} .field.half{grid-column:1/-1}
   .header>.wrap{min-height:4.5rem;gap:1rem} .logo svg{height:3.25rem}
   .hero .actions .btn,.next-grid .btn,.form-actions .btn,.path .btn{width:100%} .path>.btn{align-self:stretch}
-  .pill,.doctor-pill{border-radius:3rem;padding:2rem 1.75rem;min-height:0} .service-list a{grid-template-columns:2rem 1fr;gap:1.25rem} .service-list .arrow{display:none} .glyph{height:4rem;align-self:start}
+  .pill,.doctor-pill{border-radius:3rem;padding:2rem 1.75rem;min-height:0} .service-list a{grid-template-columns:1.25rem 1fr;gap:1.25rem} .service-list .arrow{display:none} .glyph{height:2.5rem;align-self:start}
   .signs{grid-template-columns:1fr 1fr;gap:2.25rem 1rem} .signs svg{height:5rem} .steps li{gap:1rem}
   .progress li{font-size:0} .progress li span{font-size:1rem} .progress [aria-current]{flex:3;font-size:1rem}
   .summary div{grid-template-columns:1fr} .footer-end{flex-direction:column}

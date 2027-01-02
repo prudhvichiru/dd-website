@@ -1,7 +1,7 @@
 import { Headline, Hero } from '../components/Sections';
 import { Link, Button, LinkRows } from '../components/Links';
 import { Address } from '../components/Content';
-import { BrandForm, Duo, Framed, Arrow } from '../components/Shapes';
+import { Svg, BrandForm, Duo, Framed, Arrow } from '../components/Shapes';
 import { services, specialists, locations, mapLink } from '../data/site';
 
 const l = locations[0];
@@ -100,7 +100,7 @@ export function Home() {
                 <li key={s.slug}>
                   <a href={`${s.slug}.html`}>
                     <span className="glyph" aria-hidden="true">
-                      {s.icon ? <img src={`assets/img/${s.icon}.png`} alt="" loading="lazy" /> : <BrandForm name={s.form} />}
+                      {s.form === 'solid' ? <Svg name="form-solid" /> : <BrandForm name={s.form} />}
                     </span>
                     <span>
                       <strong>{s.name}</strong>
