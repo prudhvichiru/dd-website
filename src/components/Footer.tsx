@@ -40,6 +40,7 @@ export function Footer() {
                     {l.email && <a href={`mailto:${l.email}`}>{l.email}</a>}
                   </p>
                 )}
+                <p className="footer-abn">Dementia Diagnostics Pty Ltd · ABN 18 700 637 270</p>
               </Fragment>
             ))}
           </div>
@@ -57,7 +58,7 @@ export function Footer() {
           <FooterNav label={service.label} items={service.children} />
         </div>
         <div className="footer-end">
-          <p>{`© ${new Date().getFullYear()} Dementia Diagnostics. General information only, not a replacement for advice from your doctor.`}</p>
+          <p>{`© ${new Date().getFullYear()} Dementia Diagnostics.`}</p>
           <p>
             <Link to="privacy-policy">Privacy Policy</Link> <Link to="terms-of-use">Terms of Use</Link>
           </p>
