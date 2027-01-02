@@ -145,10 +145,21 @@ main:focus,.form-section h3:focus,.errors:focus{outline:none}
 .next-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 3rem} .next-grid>*{margin-top:0!important;display:flex;flex-direction:column;align-items:flex-start} .next-grid h3{margin-bottom:.6rem} .next-grid .btn{margin-top:1.75rem} .next-grid>div>a:not(.btn){margin-top:1.25rem}
 
 /* Specialist profiles */
-.profile{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:2rem clamp(1.5rem,4vw,5rem);padding-block:clamp(2.5rem,4vw,4rem);border-top:.125rem solid var(--blue-dark);scroll-margin-top:6rem}
-.profile h3{font-size:clamp(1.75rem,1.4rem + 1.1vw,2.375rem);letter-spacing:-.022em} .role{font-weight:600;font-size:1.15rem;margin:.35rem 0 1.5rem} .profile-text>p+p{margin-top:1.1rem} .profile h4{margin:2rem 0 .75rem} .profile .note{margin-top:2.25rem}
-.portrait{max-width:22rem} .portrait img,.portrait-empty{width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover}
-.portrait-empty{border:.45rem dotted var(--blue-dark);display:grid;place-items:center;background:var(--white);color:var(--blue-dark);text-align:center;padding:2rem}
+.profiles{display:flex;flex-direction:column;gap:clamp(2.5rem,5vw,4rem)}
+.profile-card{background:var(--white);border-radius:1.5rem;padding:clamp(1.5rem,3vw,2.5rem);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:clamp(1.75rem,3.5vw,3rem);scroll-margin-top:6rem;box-shadow:0 2px 24px rgba(32,19,113,.07)}
+.pc-img{max-width:22rem;border-radius:1.25rem;overflow:hidden;transition:box-shadow .35s ease}
+.pc-img img,.pc-img .portrait-empty{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:1.25rem;display:block}
+.pc-img:hover{box-shadow:0 0 0 .35rem var(--blue-highlight),0 0 2.5rem .5rem rgba(0,221,238,.45)}
+.portrait-empty{display:grid;place-items:center;background:var(--blue-pale);color:var(--blue-dark);text-align:center;padding:2rem;height:100%}
+.pc-header{margin-bottom:1.25rem}
+.pc-header h3{font-size:clamp(1.6rem,1.2rem + 1.2vw,2.25rem);letter-spacing:-.022em;margin-bottom:.3rem}
+.pc-role{font-weight:600;font-size:1.05rem;color:var(--blue-dark);margin:.2rem 0 .75rem}
+.pc-tags{display:flex;flex-wrap:wrap;gap:.3rem .5rem;list-style:none;padding:0;margin:0}
+.pc-tags li{background:var(--blue-pale);color:var(--blue-dark);font-size:.8rem;font-weight:600;padding:.2rem .7rem;border-radius:2rem;border:.125rem solid var(--blue-highlight)}
+.pc-section{margin-bottom:1.25rem} .pc-section h4{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--blue-dark);opacity:.6;margin-bottom:.45rem} .pc-section p+p{margin-top:.6rem} .pc-section p{font-size:1rem;line-height:1.55}
+.pc-focus{display:flex;flex-wrap:wrap;gap:.4rem .5rem;list-style:none;padding:0;margin:0}
+.pc-focus li{background:var(--grey-light);color:var(--blue-dark);font-size:.85rem;padding:.25rem .75rem;border-radius:2rem;border:.125rem solid var(--rule)}
+@media (max-width:64rem){.profile-card{grid-template-columns:1fr} .pc-img{max-width:18rem;margin-inline:auto}}
 
 /* Index pages: criteria and legal */
 .index-page{padding-block:clamp(2.5rem,5vw,5rem) var(--band)}
@@ -250,9 +261,8 @@ main:focus,.form-section h3:focus,.errors:focus{outline:none}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media (max-width:30rem){
   .logo{flex:0 1 auto;min-width:0} .logo svg{height:auto;width:10.5rem;max-width:100%}
-  .menu-btn{flex:none} .profile{overflow-wrap:anywhere}
+  .menu-btn{flex:none} .profile-card{overflow-wrap:anywhere}
 }
-@media (max-width:64rem){.profile{grid-template-columns:1fr}}
 @media (max-width:30rem){.doctor-pill{grid-template-columns:minmax(0,1fr) auto} .framed,.media>*{min-width:0} .btn{padding-inline:1.25rem} h1,h2,h3,strong,address{overflow-wrap:anywhere;hyphens:auto} .service-list a>*,.link-rows a>*,.hero-grid>*{min-width:0}}
 
 /* Floating navigation bar: a rounded panel over the page, with the hero colour running behind it */
@@ -330,7 +340,7 @@ main a:not(.btn,.doctor-pill){font-weight:600} main :is(.link-rows,.service-list
 main :is(p,li,label,address)>a:not(.btn):hover,.footer a:not(.footer-logo):hover{background:var(--blue-highlight);color:var(--blue-dark);border-radius:.25rem;box-shadow:0 0 0 .2rem var(--blue-highlight)}
 .link-rows a:hover,.service-list a:hover{background:none!important;box-shadow:none!important;color:inherit!important}
 .link-rows .arrow,.service-list .arrow{transition:transform .2s} :is(.link-rows,.service-list) a:hover .arrow{transform:translateX(.4rem)}
-.hero.white,.rows,.row,.link-rows a,.service-list a,.service-list li:last-child a,.criterion,.clause,.summary,.summary div,.checklist .option,.hero-panel li,.nav>ul>li,.cols h3,.aspects li,.profile,.form-aside,.note,.side-nav a{border:0}
+.hero.white,.rows,.row,.link-rows a,.service-list a,.service-list li:last-child a,.criterion,.clause,.summary,.summary div,.checklist .option,.hero-panel li,.nav>ul>li,.cols h3,.aspects li,.form-aside,.note,.side-nav a{border:0}
 .cols h3,.aspects li,.form-aside{padding-top:0}
 .row{padding-block:1.1rem} .rows>.row:first-child{padding-top:0}
 .link-rows a{padding-block:.8rem} .service-list a{padding-block:1.1rem} .service-list li:first-child a{padding-top:0}

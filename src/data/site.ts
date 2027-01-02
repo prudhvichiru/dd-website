@@ -56,7 +56,7 @@ export const settings = {
 
   // Shows the "to be confirmed" notes on the pages.
   // Set to false only once every item in REVIEW.md has been resolved.
-  showReviewNotes: true,
+  showReviewNotes: false,
 };
 
 // Add a clinic by adding another entry. The footer, contact page, appointment
@@ -93,14 +93,22 @@ export const specialists: Specialist[] = [
     roleExplained:
       'A geriatrician is a specialist doctor for older people. Geriatricians look at how several health conditions, medicines and everyday life affect one another.',
     profile: [
-      'Dr.\u00a0Rohit\u00a0Bansal is the geriatrician at Dementia Diagnostics. The role brings together memory and thinking, physical health, medicines, mobility and daily life.',
-      'That wide view matters in a cognitive assessment. A change in memory can have more than one cause, and some causes have nothing to do with dementia.',
+      'Dr Bansal seeks to provide a comprehensive multidisciplinary health care approach for the ageing population, addressing all aspects of acute, sub-acute and rehabilitative care for hospitalised older people and those living in the community.',
+      'He endeavours to provide holistic care with an emphasis on open and effective communication with patients and their families, to enhance collaborative decision-making and improve outcomes.',
     ],
-    focus: ['Cognitive and dementia assessment', 'Comprehensive geriatric assessment', 'Complex health needs in later life'],
+    focus: [
+      'Dementia \u2014 types, characteristics and behavioural symptoms',
+      'Cognitive impairment and delirium',
+      'Comprehensive geriatric assessment',
+      'Falls and osteoporosis',
+      'Polypharmacy in older people',
+      'Parkinson\u2019s disease and non-motor symptoms',
+    ],
     services: ['high-risk-alzheimers-screening', 'comprehensive-geriatric-assessment'],
-    biography: '',
-    credentials: [],
-    portrait: '',
+    biography:
+      'Dr Bansal is a Consultant Physician and Geriatrician with over 20 years of clinical experience. He completed postgraduate training in General Medicine (DNB) in 2007, then moved to Australia to pursue research and further training in geriatrics. He was awarded the Fellowship of the Australasian College of Physicians in Geriatric Medicine (FRACP) in 2017. He has published papers on behavioural disturbances in Alzheimer\u2019s disease and the impact of socioeconomic factors on frailty, and has presented at international conferences. Dr Bansal takes a comprehensive, multidisciplinary approach to care, with an emphasis on open communication and collaborative decision-making with patients and their families.',
+    credentials: ['MBBS', 'DNB (General Medicine)', 'FRACP (Geriatric Medicine)', 'Co-founder and consultant geriatrician'],
+    portrait: 'dr-rohit-bansal.jpg',
   },
   {
     id: 'rashmi-bansal',
@@ -110,18 +118,22 @@ export const specialists: Specialist[] = [
     roleExplained:
       'An old age psychiatrist is a specialist doctor for mental health in later life. This includes mood, anxiety, behaviour and the way they connect with memory and thinking.',
     profile: [
-      'Dr.\u00a0Rashmi\u00a0Bansal is the old age psychiatrist at Dementia Diagnostics. Her role is to understand how a person is feeling, thinking and coping, and what may be behind a change.',
-      'Low mood, anxiety and changes in behaviour can look like dementia, or happen alongside it. Her assessment helps tell these apart, so that support fits the person.',
+      'Dr Bansal\u2019s focus is on a holistic model of care to promote recovery and enhance health literacy. She endeavours to provide open and effective communication with her patients, families and caregivers as a crucial part of her clinical practice.',
+      'She endorses a biopsychosocial approach to diagnosing and treating mental illness and a judicious approach to medications. She offers access to the latest evidence-based practices, including neurostimulation treatments such as Repetitive Transcranial Magnetic Stimulation (rTMS).',
     ],
     focus: [
-      'Mood, anxiety and psychosis in later life',
-      'Changes in behaviour linked with dementia',
-      'Mental health and cognition together',
+      'Older adult mental health and cognitive disorders',
+      'Dementia screening and assessment',
+      'Depression and anxiety in later life',
+      'Complex interplay of mood and cognitive disorders',
+      'Biopsychosocial approach to mental illness',
+      'Neurostimulation \u2014 Repetitive Transcranial Magnetic Stimulation (rTMS)',
     ],
     services: ['old-age-psychiatry', 'capacity-assessment'],
-    biography: '',
-    credentials: [],
-    portrait: '',
+    biography:
+      'Dr Bansal is a Consultant Psychiatrist and Psychogeriatrician. She completed her medical training in India, graduating as a gold medallist, and has diverse clinical experience in medicine since 2003. After relocating to Australia she pursued Psychiatry, developing a special interest in the mental health of older adults and the complex interplay of depression, anxiety and cognitive disorders. She has conducted research in somatoform disorders in older adults and is a Fellow of the Royal Australian and New Zealand College of Psychiatrists and a member of the Faculty of Psychiatry of Old Age. She provides outpatient and inpatient services at Robina Private Hospital and visits residential aged care facilities across the Gold Coast.',
+    credentials: ['FRANZCP', 'Fellow, Royal Australian and New Zealand College of Psychiatrists', 'Member, Faculty of Psychiatry of Old Age', 'Co-founder and consultant psychiatrist'],
+    portrait: 'dr-rashmi-bansal.jpg',
   },
 ];
 
